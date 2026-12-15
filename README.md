@@ -17,7 +17,7 @@ I build production AI systems — LLM apps, RAG pipelines, and agents — and tr
 
 | Project | What it does | Built with | Links |
 |---------|--------------|-----------|-------|
-| **fleet-portal** | Multilingual AI support agent + fleet database serving 1,000+ drivers — cut first response from ~5 min to ~5 sec | TypeScript · Anthropic API · MaaS360 | [Code](https://github.com/dallaswp13/fleet-portal) · [Live](https://fleet-portal-navy.vercel.app/) |
+| **help-desk** | Multilingual AI support agent + fleet database serving 1,000+ drivers — cut first response from ~5 min to ~5 sec | TypeScript · Anthropic API · MaaS360 | [Code](https://github.com/dallaswp13/fleet-portal) · [Live](https://fleet-portal-navy.vercel.app/) |
 | **company-brain** | Cloud RAG platform — train on and query a private knowledge base with semantic search | TypeScript · Supabase · Vercel | [Code](https://github.com/dallaswp13/company-brain) · [Live](https://brain-flax-zeta.vercel.app/) |
 | **vitalog** | AI health coach — generates personalized diet & exercise plans from your goals | JavaScript · LLM | [Code](https://github.com/dallaswp13/vitalog) · [Live](https://www.myvitalog.com/) |
 | **hermes-agent** | Personal AI agent wired into iMessage for conversational automation | Python · LLM agent | [Code](https://github.com/dallaswp13/hermes-agent) |
