@@ -4,7 +4,7 @@
 
 I lead the AI work at LA Yellow Cab, a taxi fleet of 1,800+ drivers across five offices. B.S. in Cognitive Science, UC Santa Cruz. Based in Long Beach, California.
 
-[LinkedIn](https://www.linkedin.com/in/dallas-plumley/) &nbsp;·&nbsp; [Portfolio](https://bubbles-woad.vercel.app) &nbsp;·&nbsp; [dallaswp13@gmail.com](mailto:dallaswp13@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/dallas-plumley/) &nbsp;·&nbsp; [Portfolio](https://dallasplumley.com) &nbsp;·&nbsp; [dallaswp13@gmail.com](mailto:dallaswp13@gmail.com)
 
 ## Help Desk
 
@@ -53,7 +53,7 @@ Added in December 2026: the company's first office check-in system. A bilingual 
     <td>My own operations dashboard, in daily use. A Next.js app, a Supabase Postgres database and a Python worker on an always-on Mac mini that gathers data from outside services and runs Claude to sort, summarize and act on it. Claude reaches it through an MCP connector I wrote. 1,500+ commits.</td>
   </tr>
   <tr>
-    <td width="190" valign="top"><b>Bubbles</b><br><sub>Personal · <a href="https://bubbles-woad.vercel.app">live site</a></sub></td>
+    <td width="190" valign="top"><b>Bubbles</b><br><sub>Personal · <a href="https://dallasplumley.com">live site</a></sub></td>
     <td>A folder browser drawn as glass bubbles in three.js. It doubles as my portfolio and ships as a Mac app.</td>
   </tr>
   <tr>
