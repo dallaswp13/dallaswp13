@@ -1,43 +1,91 @@
-# Hi, I'm Dallas Plumley 👋
+# Dallas Plumley
 
-### AI Solutions Engineer · Turning AI capability into practical, working tools
+**AI Solutions Engineer.** I build AI systems for operations teams, instrument them so the result can be measured, and train the people who run them.
 
-I build production AI systems — LLM apps, RAG pipelines, and agents — and train the people who use them. Self-taught builder with a Cognitive Science background: I turn what AI *can* do into what a business *needs*, then make sure teams can run it without me.
+I lead the AI work at LA Yellow Cab, a taxi fleet of 1,800+ drivers across five offices. B.S. in Cognitive Science, UC Santa Cruz. Based in Long Beach, California.
 
-- 🚀 Leading the AI initiative at a 1,000+ driver transportation company — shipped a multilingual support agent that cut response times from ~5 min to ~5 sec
-- 🛠️ I ship with Claude, the Anthropic API, and AI-assisted engineering (Claude Code, Cursor)
-- 🎓 B.S. Cognitive Science, UC Santa Cruz — *Neural Networks · Philosophy of Mind · Music & AI*
-- 💬 Retained by companies to bring their teams up to speed on agentic AI
-- 👀 Open to **AI Solutions Engineer / Forward-Deployed / AI Enablement** roles — Remote or Long Beach, CA
-- 📫 dallaswp13@gmail.com · [LinkedIn](https://www.linkedin.com/in/dallas-plumley/)
+[LinkedIn](https://www.linkedin.com/in/dallas-plumley/) &nbsp;·&nbsp; [Portfolio](https://bubbles-woad.vercel.app) &nbsp;·&nbsp; [dallaswp13@gmail.com](mailto:dallaswp13@gmail.com)
 
----
+## Help Desk
 
-## 🔧 Featured Projects
+**Driver support by text and voice with an AI first line. LA Yellow Cab, in production since September 2026.**
 
-| Project | What it does | Built with | Links |
-|---------|--------------|-----------|-------|
-| **help-desk** | Multilingual AI support agent + fleet database serving 1,000+ drivers — cut first response from ~5 min to ~5 sec | TypeScript · Anthropic API · MaaS360 | [Code](https://github.com/dallaswp13/fleet-portal) · [Live](https://fleet-portal-navy.vercel.app/) |
-| **company-brain** | Cloud RAG platform — train on and query a private knowledge base with semantic search | TypeScript · Supabase · Vercel | [Code](https://github.com/dallaswp13/company-brain) · [Live](https://brain-flax-zeta.vercel.app/) |
-| **vitalog** | AI health coach — generates personalized diet & exercise plans from your goals | JavaScript · LLM | [Code](https://github.com/dallaswp13/vitalog) · [Live](https://www.myvitalog.com/) |
-| **hermes-agent** | Personal AI agent wired into iMessage for conversational automation | Python · LLM agent | [Code](https://github.com/dallaswp13/hermes-agent) |
+A driver texts or calls one number. The system works out what is wrong, fixes the common problems itself, and hands everything else to the right person with the conversation attached. I took it from requirements through rollout, training and documentation as a solo builder, and I run it today.
 
----
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>6,000+</h3>driver messages</td>
+    <td align="center" width="25%"><h3>60%</h3>handled by the bot</td>
+    <td align="center" width="25%"><h3>6 sec</h3>median bot reply</td>
+    <td align="center" width="25%"><h3>13 min</h3>median staff reply</td>
+  </tr>
+  <tr>
+    <td align="center"><h3>1,000+</h3>remote device reboots</td>
+    <td align="center"><h3>650+</h3>issues closed by automation</td>
+    <td align="center"><h3>340+</h3>tickets resolved</td>
+    <td align="center"><h3>40</h3>staff accounts</td>
+  </tr>
+</table>
 
-## 🧰 Tech & Tools
+<sub>Totals from the first message in August 2026 to 16 December 2026, rounded. Each uses the definition on the system's own dashboard.</sub>
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
-![Anthropic API](https://img.shields.io/badge/Anthropic_API-1A1A1A?style=flat&logo=anthropic&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+#### What it does
 
-**Focus areas:** LLM application development · Retrieval-Augmented Generation (RAG) · AI agents · prompt engineering · REST API integration · AI enablement & training
+- **Triage.** Claude classifies every message against an issue taxonomy, in English or Spanish, and chooses one of four moves: answer, act, ask for the cab number, or escalate.
+- **Self-repair.** The most common fault is an in-cab payment terminal that goes offline. The system fixes it with a remote reboot through the IBM MaaS360 API, with no person involved. About four in ten of these reboots happen outside office hours.
+- **Handoff.** What the bot cannot settle goes to staff with the conversation attached. Tickets carry response and resolution deadlines.
+- **Outbound.** Broadcast texts, reminders before compliance documents and inspections expire, and documents collected by text and reviewed by staff.
+- **Measurement.** One dashboard for volume, outcomes, response time, issue types, vehicles with repeat faults, team workload and cost per vendor.
 
----
+#### Lobby
 
-## ⚡ How I work
+Added in December 2026: the company's first office check-in system. A bilingual tablet kiosk, 13 function queues, a text that tells each driver their place in line, and a waiting-room screen that calls them up. The kiosk runs as a locked Android app.
 
-I'm an applied / forward-deployed builder, not an ML researcher. My edge is shipping real AI software *fast* with modern tools — and getting non-technical teams up and running on it. If your team is trying to operationalize AI, let's talk.
+`Next.js` `TypeScript` `Supabase Postgres` `Anthropic API` `Twilio` `IBM MaaS360` `Vercel`
+
+<sub>The code belongs to my employer and is private.</sub>
+
+## Other work
+
+<table>
+  <tr>
+    <td width="190" valign="top"><b>Pilot</b><br><sub>Personal · private repository</sub></td>
+    <td>My own operations dashboard, in daily use. A Next.js app, a Supabase Postgres database and a Python worker on an always-on Mac mini that gathers data from outside services and runs Claude to sort, summarize and act on it. Claude reaches it through an MCP connector I wrote. 1,500+ commits.</td>
+  </tr>
+  <tr>
+    <td width="190" valign="top"><b>Bubbles</b><br><sub>Personal · <a href="https://bubbles-woad.vercel.app">live site</a></sub></td>
+    <td>A folder browser drawn as glass bubbles in three.js. It doubles as my portfolio and ships as a Mac app.</td>
+  </tr>
+  <tr>
+    <td width="190" valign="top"><b>Fleet support agent</b><br><sub>LA Yellow Cab · retired 2026</sub></td>
+    <td>The predecessor to Help Desk: a multilingual support agent on the Anthropic API that served 1,000+ drivers for about two years and cut first response from about 5 minutes to about 5 seconds.</td>
+  </tr>
+  <tr>
+    <td width="190" valign="top"><b>AI consulting</b><br><sub>Independent · 2026 to present</sub></td>
+    <td>Retained by a mortgage quality-control firm to bring agentic AI into its hiring operations. I trained the team on Claude Cowork and built a screening workflow that processes thousands of résumés.</td>
+  </tr>
+</table>
+
+## How I work
+
+- **Applied, not research.** I build on top of large language models: agents, tool use, retrieval and orchestration. I do not train models.
+- **AI-assisted development.** I ship production software with Claude Code and say so. My part is the problem definition, the system design and the decision about what to measure.
+- **Measure first.** A system that cannot show its resolution rate, its escalations and its cost is not finished.
+- **Adoption is part of the build.** Everything I ship comes with training and documentation for the people who will run it.
+
+## Tools
+
+<table>
+  <tr>
+    <td width="120"><b>AI</b></td>
+    <td>Claude and the Anthropic API · agents and tool use · MCP · retrieval with pgvector · prompt design</td>
+  </tr>
+  <tr>
+    <td width="120"><b>Build</b></td>
+    <td>TypeScript · Python · SQL · Next.js · Supabase · Vercel · REST and webhook integration</td>
+  </tr>
+  <tr>
+    <td width="120"><b>Operations</b></td>
+    <td>MDM (IBM MaaS360, Esper, Scalefusion, Samsung Knox) · Android Enterprise · Twilio · Zapier · Make</td>
+  </tr>
+</table>
