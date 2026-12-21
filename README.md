@@ -57,10 +57,6 @@ Added in December 2026: the company's first office check-in system. A bilingual 
     <td>A folder browser drawn as glass bubbles in three.js. It doubles as my portfolio and ships as a Mac app.</td>
   </tr>
   <tr>
-    <td width="190" valign="top"><b>Fleet support agent</b><br><sub>LA Yellow Cab · retired 2026</sub></td>
-    <td>The predecessor to Help Desk: a multilingual support agent on the Anthropic API that served 1,000+ drivers for about two years and cut first response from about 5 minutes to about 5 seconds.</td>
-  </tr>
-  <tr>
     <td width="190" valign="top"><b>AI consulting</b><br><sub>Independent · 2026 to present</sub></td>
     <td>Retained by a mortgage quality-control firm to bring agentic AI into its hiring operations. I trained the team on Claude Cowork and built a screening workflow that processes thousands of résumés.</td>
   </tr>
