@@ -40,6 +40,7 @@ A driver texts or calls one number. The system works out what is wrong, fixes th
 - **Handoff.** What the bot cannot settle goes to staff with the conversation attached. Tickets carry response and resolution deadlines.
 - **Outbound.** Broadcast texts, reminders before compliance documents and inspections expire, and documents collected by text and reviewed by staff.
 - **Measurement.** One dashboard for volume, outcomes, response time, issue types, vehicles with repeat faults, team workload and cost per vendor.
+- **Evaluation.** An offline test scores how the bot reads a message: 50+ labeled driver messages, precision and recall for each action, and mistakes priced by harm to the driver. A needless handoff costs 1, a wrong remote action 10. [How it works](https://dallasplumley.com/read#help-desk-evals)
 
 #### Lobby
 
@@ -78,7 +79,7 @@ Added in December 2026: the company's first office check-in system. A bilingual 
 <table>
   <tr>
     <td width="120"><b>AI</b></td>
-    <td>Claude and the Anthropic API · agents and tool use · MCP · retrieval with pgvector · prompt design</td>
+    <td>Claude and the Anthropic API · agents and tool use · MCP · retrieval with pgvector · prompt design · offline evaluation</td>
   </tr>
   <tr>
     <td width="120"><b>Build</b></td>
