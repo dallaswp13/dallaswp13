@@ -14,7 +14,7 @@ A driver texts or calls one number. The system works out what is wrong, fixes th
 
 <a href="https://dallasplumley.com/read#help-desk-demo"><img src="assets/help-desk-demo.jpg" width="100%" alt="Watch the Help Desk demo video, 2 minutes 48 seconds"></a>
 
-<sub><b><a href="https://dallasplumley.com/read#help-desk-demo">Watch the Help Desk demo</a> (2:48, voices: elevenlabs.io).</b> Names, messages and numbers in the video are sample data.</sub>
+<sub><b><a href="https://dallasplumley.com/read#help-desk-demo">Watch the Help Desk demo</a> (2:48, voices: elevenlabs.io).</b> Names and data are for demonstration purposes only.</sub>
 
 <table>
   <tr>
