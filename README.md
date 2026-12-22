@@ -12,6 +12,10 @@ I lead the AI work at LA Yellow Cab, a taxi fleet of 1,800+ drivers across five 
 
 A driver texts or calls one number. The system works out what is wrong, fixes the common problems itself, and hands everything else to the right person with the conversation attached. I took it from requirements through rollout, training and documentation as a solo builder, and I run it today.
 
+<a href="https://dallasplumley.com/read#help-desk-demo"><img src="assets/help-desk-demo.jpg" width="100%" alt="Watch the Help Desk demo video, 2 minutes 48 seconds"></a>
+
+<sub><b><a href="https://dallasplumley.com/read#help-desk-demo">Watch the Help Desk demo</a> (2:48, voices: elevenlabs.io).</b> Names, messages and numbers in the video are sample data.</sub>
+
 <table>
   <tr>
     <td align="center" width="25%"><h3>6,000+</h3>driver messages</td>
