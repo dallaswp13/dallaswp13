@@ -63,7 +63,7 @@ Added in December 2026: the company's first office check-in system. A bilingual 
   </tr>
   <tr>
     <td width="190" valign="top"><b>AI consulting</b><br><sub>Independent · 2026 to present</sub></td>
-    <td>Retained by a mortgage quality-control firm to bring agentic AI into its hiring operations. I trained the team on Claude Cowork and built a screening workflow that processes thousands of résumés.</td>
+    <td>Retained by a mortgage quality-control firm to bring agentic AI into its hiring operations. I coached the firm's CTO one-on-one in Claude Cowork and built a screening workflow that processes thousands of résumés.</td>
   </tr>
 </table>
 
